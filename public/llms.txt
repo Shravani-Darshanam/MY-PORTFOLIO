@@ -1,0 +1,7 @@
+# Shravani Darshanam
+Final-year B.Tech student (Electronics and Communication Engineering, RGUKT Basar). Aspiring Java backend developer.
+Skills: Java, SQL, MySQL, Spring Boot (learning), HTML, CSS, JavaScript, Data Structures and Algorithms.
+Projects: Student Management System (Java, Spring Boot, MySQL); Sentiment Analysis for Product Reviews (Python, ML); CodeTrack.
+GitHub: https://github.com/Shravani-Darshanam
+LinkedIn: https://www.linkedin.com/in/shravani-darshanam-071875260/
+Email: shravanidarshanam9@gmail.com
